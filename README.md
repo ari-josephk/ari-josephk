@@ -1,7 +1,7 @@
-<table>
+https://github.com/ari-josephk/ari-josephk/blob/main/README.md<table>
     <tr>
         <td>
-            <img src="https://gcdnb.pbrd.co/images/xWws3qF5HKq0.png?o=1" alt="Ari Joseph Khaytser Profile Photo" width="200" style="border-radius:50%;">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.5-oq6PTLcUTyf_XeTgojwAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Ari Joseph Khaytser Profile Photo" width="200" style="border-radius:50%;">
         </td>
         <td>
             <h1 style="margin-left: 20px;">Ari Joseph Khaytser</h1>
