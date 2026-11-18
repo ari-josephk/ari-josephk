@@ -1,13 +1,20 @@
-https://github.com/ari-josephk/ari-josephk/blob/main/README.md<table>
-    <tr>
-        <td>
-            <img src="https://tse2.mm.bing.net/th/id/OIP.5-oq6PTLcUTyf_XeTgojwAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Ari Joseph Khaytser Profile Photo" width="200" style="border-radius:50%;">
-        </td>
-        <td>
-            <h1 style="margin-left: 20px;">Ari Joseph Khaytser</h1>
-        </td>
-    </tr>
-</table>
+https://github.com/ari-josephk/ari-josephk/blob/main/README.md
+
+<p align="center">
+  <img
+    src="https://tse2.mm.bing.net/th/id/OIP.5-oq6PTLcUTyf_XeTgojwAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    alt="Ari Joseph Khaytser"
+    width="200"
+    style="border-radius:50%;"
+  />
+</p>
+
+<h1 align="center">Ari Joseph Khaytser</h1>
+
+<p align="center">
+  Software Developer • AI & Machine Learning • NYU MS/BS Computer Science
+</p>
+
 
 I am a software developer in the New York City Area. I graduated in 2024 with a Bachelor's and Master's in Computer Science from NYU, with a concentration on artificial intelligence. On this GitHub page, you will find some of my projects outside of work. 
 
